@@ -10,5 +10,6 @@ Repositório destinado ao meu aprendizado em Python onde resolvo problemas propo
 
 ## Pastas e seus respectivos conteúdos:
 Fundamentos/
+
   TiposPrimitivos/
   

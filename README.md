@@ -9,7 +9,5 @@ Repositório destinado ao meu aprendizado em Python onde resolvo problemas propo
 [3. Estruturas Compostas](https://youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH&si=PcMuaT_NdjemHbvZ)
 
 ## Pastas e seus respectivos conteúdos:
-Fundamentos/
 
-  TiposPrimitivos/
   

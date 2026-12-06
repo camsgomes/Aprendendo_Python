@@ -7,3 +7,8 @@ Repositório destinado ao meu aprendizado em Python onde resolvo problemas propo
 [2. Estruturas de Controle](https://youtube.com/playlist?list=PLHz_AreHm4dk_nZHmxxf_J0WRAqy5Czye&si=Ce3uX5MldioxA4LL)
 
 [3. Estruturas Compostas](https://youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH&si=PcMuaT_NdjemHbvZ)
+
+## Pastas e seus respectivos conteúdos:
+Fundamentos/
+  TiposPrimitivos/
+  
